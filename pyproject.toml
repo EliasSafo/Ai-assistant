@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "ai-assistant"
+version = "0.1.0"
+description = ""
+authors = ["Elias Safo <eliassafo@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+requests = "^2.33.0"
+fastapi = "^0.135.2"
+uvicorn = "^0.42.0"
+python-multipart = "^0.0.22"
+onnxruntime = "<1.24"
+faster-whisper = "^1.2.1"
+piper-tts = "^1.4.2"
+
+
+[tool.poetry.group.dev.dependencies]
+isort = "^8.0.1"
+black = "^26.3.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
